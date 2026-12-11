@@ -29,6 +29,7 @@ I'm a computer science student in Jordan learning software development through h
 | [Bank Project](https://github.com/qaisradaideh-collab/Bank_Project) | A C++ bank management system with a dedicated ATM system. |
 | [C++ Small Games](https://github.com/qaisradaideh-collab/Cpp-Small-Games) | Console mini-games, including a math quiz and Rock-Paper-Scissors. |
 | [C# Small Projects](https://github.com/qaisradaideh-collab/C_Sharp-Small-Projects) | A collection of small projects built while practicing C#. |
+| [Image Viewer](https://github.com/qaisradaideh-collab/Image_Viewer) | A C# Windows desktop app for opening and browsing images |
 
 ## 📚 Learning Journey
 
